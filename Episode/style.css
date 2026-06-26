@@ -1,0 +1,619 @@
+/* ------------------------
+   RESET
+-------------------------*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#050505;
+    color:white;
+    overflow-x:hidden;
+}
+
+
+/* ------------------------
+   GRID BACKGROUND
+-------------------------*/
+
+.bg-grid{
+
+    position:fixed;
+    inset:0;
+
+    background:
+
+    linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),
+
+    linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);
+
+    background-size:60px 60px;
+
+    z-index:-2;
+
+}
+
+.bg-grid::after{
+
+    content:"";
+
+    position:absolute;
+    inset:0;
+
+    background:
+    radial-gradient(circle at top,#2563eb33,transparent 45%),
+    radial-gradient(circle at bottom,#06b6d433,transparent 45%);
+
+}
+
+
+/* ------------------------
+   SECTION
+-------------------------*/
+
+.section{
+
+    width:min(1200px,90%);
+    margin:auto;
+
+    padding:140px 0;
+
+}
+
+.section h2{
+
+    text-align:center;
+    font-size:56px;
+    font-weight:800;
+
+    margin-bottom:70px;
+
+}
+
+.section-text{
+
+    margin-top:45px;
+
+    text-align:center;
+
+    color:#9ca3af;
+
+    font-size:22px;
+
+}
+
+
+/* ------------------------
+   HERO
+-------------------------*/
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+}
+
+.episode-tag{
+
+    padding:12px 24px;
+
+    border:1px solid rgba(255,255,255,.12);
+
+    border-radius:100px;
+
+    color:#60a5fa;
+
+    margin-bottom:40px;
+
+    background:#111;
+
+}
+
+.hero h1{
+
+    font-size:clamp(70px,10vw,120px);
+
+    line-height:1;
+
+    font-weight:900;
+
+}
+
+.hero span{
+
+    color:#60a5fa;
+
+}
+
+.hero p{
+
+    margin-top:35px;
+
+    font-size:28px;
+
+    color:#9ca3af;
+
+}
+
+.scroll{
+
+    margin-top:80px;
+
+    animation:float 2s infinite;
+
+    color:#60a5fa;
+
+    font-size:18px;
+
+}
+
+
+/* ------------------------
+   CONFUSION
+-------------------------*/
+
+.confusion-cloud{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:20px;
+
+}
+
+.confusion-cloud span{
+
+    padding:18px 34px;
+
+    background:#111;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:50px;
+
+    font-size:20px;
+
+    transition:.35s;
+
+    cursor:pointer;
+
+}
+
+.confusion-cloud span:hover{
+
+    transform:translateY(-8px);
+
+    background:#2563eb;
+
+}
+
+
+/* ------------------------
+   CARDS
+-------------------------*/
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+    gap:28px;
+
+}
+
+.card{
+
+    background:#111;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:22px;
+
+    padding:40px;
+
+    transition:.35s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-12px);
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 40px #2563eb33;
+
+}
+
+.card h3{
+
+    color:#60a5fa;
+
+    font-size:42px;
+
+}
+
+.card h4{
+
+    margin-top:25px;
+
+    font-size:28px;
+
+}
+
+
+/* ------------------------
+   TURNING POINT
+-------------------------*/
+
+.turning{
+
+    text-align:center;
+
+}
+
+.quote{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:30px;
+
+    font-size:clamp(45px,6vw,80px);
+
+    font-weight:800;
+
+}
+
+.quote span{
+
+    color:#60a5fa;
+
+}
+
+
+/* ------------------------
+   ROADMAP
+-------------------------*/
+
+.roadmap{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.roadmap-item{
+
+    width:340px;
+
+    text-align:center;
+
+    padding:24px;
+
+    margin:10px;
+
+    background:#111;
+
+    border-radius:16px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    font-size:26px;
+
+    transition:.35s;
+
+}
+
+.roadmap-item:hover{
+
+    transform:scale(1.06);
+
+    background:#2563eb;
+
+}
+
+.arrow{
+
+    font-size:34px;
+
+    color:#60a5fa;
+
+}
+
+.success{
+
+    background:#2563eb;
+
+}
+
+
+/* ------------------------
+   RESULTS
+-------------------------*/
+
+.results{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:30px;
+
+}
+
+.result-card{
+
+    background:#111;
+
+    padding:45px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.35s;
+
+}
+
+.result-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 0 40px #2563eb44;
+
+}
+
+.result-card h3{
+
+    color:#60a5fa;
+
+    font-size:28px;
+
+}
+
+.result-card p{
+
+    margin-top:20px;
+
+    color:#9ca3af;
+
+    font-size:18px;
+
+}
+
+
+/* ------------------------
+   LESSONS
+-------------------------*/
+
+.lesson-list{
+
+    display:grid;
+
+    gap:28px;
+
+}
+
+.lesson{
+
+    padding:34px;
+
+    border-left:6px solid #2563eb;
+
+    background:#111;
+
+    font-size:30px;
+
+    border-radius:14px;
+
+    transition:.35s;
+
+}
+
+.lesson:hover{
+
+    transform:translateX(15px);
+
+}
+
+
+/* ------------------------
+   ENDING
+-------------------------*/
+
+.ending{
+
+    min-height:70vh;
+
+}
+
+.ending h2{
+
+    font-size:70px;
+
+}
+
+.ending p{
+
+    margin-top:30px;
+
+}
+
+
+/* ------------------------
+   ANIMATION
+-------------------------*/
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/* ------------------------
+   RESPONSIVE
+-------------------------*/
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:56px;
+
+}
+
+.section h2{
+
+font-size:38px;
+
+}
+
+.quote{
+
+font-size:34px;
+
+}
+
+.lesson{
+
+font-size:22px;
+
+}
+
+.roadmap-item{
+
+width:90%;
+
+}
+
+}
+
+/* Reveal Animation */
+
+.hidden{
+    opacity:0;
+    transform:translateY(80px);
+    transition:1s ease;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* Cursor Glow */
+
+.cursor-glow{
+
+    width:350px;
+    height:350px;
+
+    position:fixed;
+
+    border-radius:50%;
+
+    background:radial-gradient(#2563eb55,transparent 70%);
+
+    pointer-events:none;
+
+    transform:translate(-50%,-50%);
+
+    z-index:-1;
+
+    filter:blur(50px);
+
+}
+
+/* Progress Bar */
+
+.progress-bar{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    height:4px;
+
+    background:#3b82f6;
+
+    width:0;
+
+    z-index:9999;
+
+}
+
+/* Floating Tags */
+
+.confusion-cloud span{
+
+    animation:floating 5s ease-in-out infinite;
+
+}
+
+@keyframes floating{
+
+0%{transform:translateY(0);}
+
+50%{transform:translateY(-12px);}
+
+100%{transform:translateY(0);}
+
+}
+
+/* Active Roadmap */
+
+.active{
+
+    background:#2563eb;
+
+    transform:scale(1.05);
+
+    box-shadow:0 0 40px #3b82f655;
+
+}
